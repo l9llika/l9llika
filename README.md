@@ -47,7 +47,8 @@ Key requirements:
 - **Localization**: The interface is in Russian (`lang="ru"`), and the project is hosted on a `.ru` domain.
 
 [View repository](https://github.com/l9llika/hacker-news-test-assignment)
-[devformatters.ru](https://github.com/l9llika/devformatter)
+
+It’s alive [devformatters.ru](https://github.com/l9llika/devformatter)
 
 ### Mesto — Fullstack Application
 React, Node.js, Express, MongoDB
